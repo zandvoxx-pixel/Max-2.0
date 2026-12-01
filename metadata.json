@@ -1,0 +1,6 @@
+{
+  "name": "MAX",
+  "description": "MAX - Your Personal AI voice and chat assistant powered by Gemini.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
